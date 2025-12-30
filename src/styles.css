@@ -10,7 +10,6 @@
   max-width: 100%;
 }
 
-
 /* ---------- Base ---------- */
 .amigo-loading {
   padding: 12px;
@@ -134,7 +133,7 @@
 }
 
 .amigo-step-circle.active {
-  background: var(--amigo-primary, #4f46e5); /* ✅ filled circle */
+  background: var(--amigo-primary, #4f46e5); /*  filled circle */
   color: #ffffff;
 }
 
@@ -159,7 +158,6 @@
 .amigo-step-btn:focus-visible .amigo-step-circle {
   box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.25);
 }
-
 
 /* ---------- Cards ---------- */
 .amigo-card {

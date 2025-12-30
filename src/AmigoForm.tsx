@@ -240,7 +240,7 @@ export function AmigoForm(props: AmigoFormProps) {
       borderColor: st.borderColor ?? undefined,
       borderRadius: st.borderRadius ? `${st.borderRadius}px` : undefined,
 
-      // ✅ allow CSS to use your schema button color for circles/focus etc.
+      //  allow CSS to use your schema button color for circles/focus etc.
       ["--amigo-primary" as any]: baseButtonStyle.bg,
     } as React.CSSProperties;
   };
@@ -272,7 +272,6 @@ export function AmigoForm(props: AmigoFormProps) {
     columnGap: `${num((resolvedSchema?.spacing as any)?.gapX, 12)}px`,
     rowGap: `${num((resolvedSchema?.spacing as any)?.gapY, 12)}px`,
   };
-
 
   const setFieldTouched = (key: string) =>
     setTouched((t) => ({ ...t, [key]: true }));
@@ -732,7 +731,6 @@ export function AmigoForm(props: AmigoFormProps) {
     );
   };
 
-
   return (
     <div className={`amigo-form-root ${props.className || ""}`.trim()}>
       <form onSubmit={submit} style={getFormStyle()} className={formClass}>
@@ -774,7 +772,7 @@ export function AmigoForm(props: AmigoFormProps) {
               />
             </div>
 
-            {/* ✅ circle stepper */}
+            {/*  circle stepper */}
             <div className="amigo-stepper">
               {orderedSteps.map((s, idx) => {
                 const active = idx === activeStepIndex;
